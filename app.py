@@ -24,7 +24,7 @@ def charger_modele():
 
 @st.cache_data
 def charger_donnees():
-    return pd.read_csv(BASE / "data" / "df_clean.csv", index_col=0, parse_dates=True).sort_index()
+        return pd.read_csv(BASE / "df_clean.csv", index_col=0, parse_dates=True).sort_index()
 
 
 def construire_variables(df, colonnes):
